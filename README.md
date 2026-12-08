@@ -1,6 +1,6 @@
 # Hi there, I'm Bhavana 👋
 
-🎓 B.Tech CSE @ KL University (CGPA: 9.67/10) | Full Stack Developer | AI/ML Enthusiast  
+🎓 B.Tech CSE @ KL University (CGPA: 9.7/10) | Full Stack Developer | AI/ML Enthusiast  
 🏆 Top 200 — Flipkart Girls Wanna Code 7.0 (2026) | Oracle & Azure Certified
 
 ---
